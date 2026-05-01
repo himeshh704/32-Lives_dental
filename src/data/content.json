@@ -1,0 +1,91 @@
+{
+  "businessName": "32 Lives Multispeciality Dental Clinic",
+  "tagline": "World Class Treatments With Quality & Hygiene. Come smile with us.",
+  "dentists": [
+    {
+      "name": "Dr. Dron Lakhani",
+      "specialty": "Prosthodontist"
+    },
+    {
+      "name": "Dr. Jigna Lakhani",
+      "specialty": "Dentist"
+    }
+  ],
+  "services": [
+    {
+      "title": "Dental Implants",
+      "description": "Dental implants may be an option for people who have lost a tooth or teeth due to periodontal disease, an injury, or some other reason. Regain your confidence with Dental Implants."
+    },
+    {
+      "title": "Root Canal Treatment",
+      "description": "You need a root canal! This is actually one of the most scariest phrases to hear, thereby preventing people from getting the treatment they need. We make it painless."
+    },
+    {
+      "title": "Smile Designing & Dental Veneers",
+      "description": "Dental veneers are mainly a very thin layer of filling (cosmetic) material placed over a tooth to improve the aesthetics of a smile and/or protect the tooth's surface from damage."
+    },
+    {
+      "title": "Teeth Whitening & Bleaching",
+      "description": "Who would not want a beautiful dazzling smile with sparkling white teeth? A very effective way of lightening the natural colour of your teeth without removing any of the tooth surface."
+    },
+    {
+      "title": "Gum Treatment",
+      "description": "Gum disease also known as periodontal disease is one of the most common diseases affecting the oral cavity."
+    },
+    {
+      "title": "Children Dentistry",
+      "description": "Pediatric dentistry is the specialized branch of dentistry which deals with habits like thumb and finger sucking, mouth breathing, etc."
+    },
+    {
+      "title": "Cosmetic Filling",
+      "description": "Cosmetic fillings are also known as tooth coloured fillings or composite fillings."
+    },
+    {
+      "title": "Teeth Braces & Invisalign",
+      "description": "Dreaming of a beautiful, well aligned smile without people knowing that you are undergoing treatment? Try our clear aligners and lingual braces."
+    },
+    {
+      "title": "Dental Surgeries",
+      "description": "Oral surgery includes a range of surgical procedures that are conducted in the mouth and jaws, including removal of wisdom teeth."
+    }
+  ],
+  "contact": {
+    "phones": [
+      "+91-9571580685",
+      "+91-9571580681"
+    ],
+    "emails": [
+      "info@32lives.in",
+      "dronlakhani@gmail.com"
+    ],
+    "address": "483, 5th 'B' Road, Opp. KC Lawn, Near Kalyan Jewellers, Sardarpura, Jodhpur (Raj.)",
+    "hours": "Mon to Sat: 10.00 am to 08.00 pm | Sun: 10:30 am to 01:30 pm"
+  },
+  "testimonials": [
+    {
+      "name": "Julie Parkinsons",
+      "location": "USA",
+      "text": "While in Jodhpur I decided to have some much needed dental work carried out... I had 8 crowns and 2 root canals... carried out to a very high standard and pain free! All the staff are polite and efficient."
+    },
+    {
+      "name": "indudeep chhachhi",
+      "location": "Jodhpur",
+      "text": "Dr. Dron Lakhani is exemplary in every respect-- his professionalism, his dental expertise, and, most of all, his courteous and empathetic approach... Having lived in U.S.A. for the last few decades... his service was even better than what I have experienced in U.S."
+    },
+    {
+      "name": "neha jain",
+      "location": "Jodhpur",
+      "text": "Dr. Jigna Lakhani did my scaling, polishing and composite for tooth crack... She is extremely professional and thorough and spent over an hour making sure my teeth were perfect. I would highly recommend her. She is far superior than the dentists we have in the US and New Delhi."
+    },
+    {
+      "name": "saurav parakh",
+      "location": "Jodhpur",
+      "text": "Both the doctors here- Dr. Jigna & Dr. Dron are excellent! ... Dr Jigna explained the procedure(root canal treatment), asks if i have any questions or worries and does all in her power to make you feel at ease."
+    },
+    {
+      "name": "Aishwarya Arya",
+      "location": "Jodhpur",
+      "text": "Excellent hygiene facilities, latest equipments along with the team's hospitality towards their patients' surely gives the best clinical experience... Very trustworthy."
+    }
+  ]
+}
